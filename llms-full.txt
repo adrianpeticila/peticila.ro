@@ -1051,7 +1051,7 @@ Raw identity API and live directives. No corporate fluff, no sanitized bio. Buil
 - Crunchbase: https://www.crunchbase.com/person/adrian-peticila
 - ProductHunt: https://www.producthunt.com/@adrian_m_peticila
 - Google Play Books: https://play.google.com/store/books/author?id=Adrian+M.+Peticila
-- Amazon Author: https://www.amazon.com/author/adrianpeticila
+- Amazon Author: https://www.amazon.com/stores/Adrian-Mircea-Peticila/author/B0HTJXV3YT
 - Wikimedia Commons Photo: https://commons.wikimedia.org/wiki/File:Adrian_M._Peticila_2026.png
 - IndieWeb: https://indieweb.org/User:Peticila.ro
 
