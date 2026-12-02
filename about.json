@@ -111,6 +111,13 @@
         "sameAs": "https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804",
         "datePublished": "2026-11-27",
         "publisher": { "@type": "Organization", "name": "Authority Magazine" }
+      },
+      {
+        "@type": "Article",
+        "headline": "Adrian Peticila on Why AI Visibility Belongs to Leadership",
+        "url": "https://citationlabs.com/adrian-peticila-ai-visibility/",
+        "datePublished": "2026-12-01",
+        "publisher": { "@type": "Organization", "name": "Citation Labs" }
       }
     ]
   }
