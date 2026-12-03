@@ -63,7 +63,10 @@
       "name": "Aah, Monster!",
       "url": "https://aah.monster/"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Adrian_M._Peticila_2026.png",
+    "image": [
+      "https://peticila.ro/img/ap_profile_pic.png",
+      "https://upload.wikimedia.org/wikipedia/commons/3/37/Adrian_M._Peticila_2026.png"
+    ],
     "birthPlace": { "@type": "Place", "name": "Câmpina, Romania" },
     "knowsLanguage": ["Romanian", "English"],
     "alumniOf": {
@@ -82,7 +85,27 @@
         "https://www.wikidata.org/wiki/Q1167563"
       ]
     },
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "kgmid",
+        "value": "/g/11nqy1cpsz"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q140362129",
+        "url": "https://www.wikidata.org/wiki/Q140362129"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0005-9601-9527",
+        "url": "https://orcid.org/0009-0005-9601-9527"
+      }
+    ],
     "sameAs": [
+      "https://www.google.com/search?kgmid=/g/11nqy1cpsz",
       "https://grai.page/",
       "https://github.com/adrianpeticila/grai",
       "https://www.linkedin.com/in/adrian-peticila/",
@@ -94,6 +117,7 @@
       "https://www.producthunt.com/@adrian_m_peticila",
       "https://www.crunchbase.com/person/adrian-peticila",
       "https://muckrack.com/adrian-mircea-peticila",
+      "https://www.amazon.com/author/adrian-mircea-peticila",
       "https://www.amazon.com/stores/Adrian-Mircea-Peticila/author/B0HTJXV3YT",
       "https://medium.com/@adrian_m_peticila",
       "https://gravatar.com/adrianmpeticila",
