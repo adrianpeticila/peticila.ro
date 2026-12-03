@@ -56,6 +56,8 @@ If your pipeline is stalling or your positioning isn't landing with enterprise b
 
 Related
 
+- [Fractional CMO](https://peticila.ro/fractional-cmo/)
+- [B2B Growth](https://peticila.ro/b2b-growth/)
 - [Brand Strategy](https://peticila.ro/brand-strategy/)
 - [Uncliché Your Brand](https://peticila.ro/uncliche/)
 

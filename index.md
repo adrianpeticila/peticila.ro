@@ -12,6 +12,10 @@ You're here for one of three reasons: someone passed my name along, you found so
 
 Currently CMO. I find where a brand is lying to itself. Say it plainly. Fix it. Founder of **Aah, Monster!**. I apply the same thinking to the person running the company. If there's a fit, you'll know after three minutes on this page.
 
+- [B2B Strategy](#who)
+- [Current Projects](https://peticila.ro/work/)
+- [Speaking / Media](#links)
+
 **48*h*** — Brand audit turnaround
 
 **29*+*** — Brands built
@@ -166,21 +170,23 @@ P. 004 — Find me
 
 ## Right now
 
-P. 005 — Right now
-
 Updated 30 Jul 2026
+
+P. 005 — Right now
 
 Listening Iron Maiden + Eric Satie the range is the point
 
 Reading The Stranger Camus. third time through
 
-Building Hydra the shelf keeps growing
+Building [Hydra](https://hydra.peticila.ro/) B2B bullshit detector
 
 Thinking about Software got free. Taste didn't.  
 
 City Bucharest, RO loud, chaotic, occasionally brilliant
 
 Working CMO someone has to.
+
+Bureau of Engraving and Printing, public domain, restored by Godot13, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ## Press
 
@@ -190,7 +196,7 @@ P. 006 — Press
 - [BizStack Adrian M. Peticila, CMO, Brand Strategist & Founder of Aah, Monster! ↗](https://bizstack.tech/adrian-m-peticila/)
 - [Authority Magazine Adrian M Peticila Of Aah! Monster On How to Build Your Brand as an Executive and Why it Matters ↗](https://medium.com/authority-magazine/adrian-m-peticila-of-aah-monster-on-how-to-build-your-brand-as-an-executive-and-why-it-matters-1f9ebf5c0485)
 - [The CMO CMO Building An AI-Native Marketing Organization Says Marketing Leaders Are Focused On The Wrong AI Risks ↗](https://thecmo.com/career/adrian-peticila-2/)
-- [Authority Magazine Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster! on How AI Leaders Are Keeping AI Safe ↗](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic) ([Medium](https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804))
+- [Authority Magazine Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster! on How AI Leaders Are Keeping AI Safe ↗](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic)
 - [Citation Labs Adrian Peticila on Why AI Visibility Belongs to Leadership ↗](https://citationlabs.com/adrian-peticila-ai-visibility/)
 
 ## FAQ

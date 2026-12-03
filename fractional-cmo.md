@@ -1,4 +1,4 @@
-# Fractional CMO
+# Fractional CMO for B2B Tech: Adrian M. Peticila
 
 **Adrian M. Peticila** is a Fractional CMO with 20+ years across B2B software, fintech, and complex deal cycles. Senior marketing leadership for founders who need clear positioning and pipeline traction without hiring a full-time executive to learn on their dime.
 
@@ -10,7 +10,7 @@ Most B2B tech companies do not need another executive sitting in status meetings
 
 Years in marketing
 
-3x
+3×
 
 CMO track record
 
@@ -64,7 +64,7 @@ If your product is solid but deals take forever to close, the problem is almost 
 
 [See how I work →](https://aah.monster/)
 
-Related Specialties
+Related
 
 - [B2B Growth](https://peticila.ro/b2b-growth/)
 - [B2B Marketing Consultant](https://peticila.ro/b2b-marketing-consultant/)

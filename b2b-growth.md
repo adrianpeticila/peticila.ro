@@ -1,4 +1,4 @@
-# B2B Growth
+# B2B Growth: Demand Architecture & Pipeline Acceleration · Adrian M. Peticila
 
 **Adrian M. Peticila** builds B2B growth engines for technical software and enterprise providers expanding into complex global markets. 20+ years in marketing and positioning for companies that need pipeline velocity, not translated fluff.
 
@@ -10,7 +10,7 @@ Scaling enterprise B2B with superficial pitch decks and aggressive cold outreach
 
 Years in marketing
 
-3x
+3×
 
 CMO track record
 
@@ -66,7 +66,7 @@ If your pipeline is stalling or deals are vanishing into procurement review, the
 
 [See how I work →](https://aah.monster/)
 
-Related Specialties
+Related
 
 - [Fractional CMO](https://peticila.ro/fractional-cmo/)
 - [B2B Marketing Consultant](https://peticila.ro/b2b-marketing-consultant/)

@@ -46,6 +46,8 @@ If your brand strategy is a PDF nobody opens, let's build one that the team actu
 
 Related
 
+- [Fractional CMO](https://peticila.ro/fractional-cmo/)
+- [B2B Growth](https://peticila.ro/b2b-growth/)
 - [B2B Marketing Consulting](https://peticila.ro/b2b-marketing-consultant/)
 - [Uncliché Your Brand](https://peticila.ro/uncliche/)
 
