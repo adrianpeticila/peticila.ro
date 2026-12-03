@@ -36,6 +36,30 @@ Contact: adrian@peticila.ro
 
 **0** — Vague deliverables
 
+Bios
+
+## alternate bios
+
+Standard bios for intros, events, press, and speaker profiles. Select a format and copy.
+
+1-Line
+
+50-Word
+
+100-Word
+
+Speaker Bio
+
+Press Bio
+
+14 words
+
+Copy
+
+CMO and brand strategist with 20+ years building and scaling B2B, fintech, and financial brands.
+
+Machine-readable profile: [about.json](https://peticila.ro/about.json)
+
 Side work
 
 ## aah, monster!
@@ -60,6 +84,14 @@ Authority Magazine [Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster
 
 Citation Labs [Adrian Peticila on Why AI Visibility Belongs to Leadership](https://citationlabs.com/adrian-peticila-ai-visibility/)
 
+Books
+
+## books
+
+Kindle Direct Publishing · English · ASIN B0H8KGRPXG [The Ultimate Personal Branding Manual](https://www.amazon.com/dp/B0H8KGRPXG) by Adrian M. Peticila · [Google Play Books](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ)
+
+Kindle Direct Publishing · English · ASIN B0H8Q8CFWK [Getting Over Your Branding Fears](https://www.amazon.com/dp/B0H8Q8CFWK) by Adrian M. Peticila · Google Play title: [Fear is the Brand Killer](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ)
+
 Elsewhere
 
 ## find me
@@ -72,6 +104,11 @@ The same person across the web. If a profile isn't linked here, it isn't me.
 - [GitHub Sponsors adrianpeticila](https://github.com/sponsors/adrianpeticila)
 - [Aah, Monster! aah.monster](https://aah.monster/)
 - [Crunchbase person/adrian-peticila](https://www.crunchbase.com/person/adrian-peticila)
+- [Muck Rack adrian-mircea-peticila](https://muckrack.com/adrian-mircea-peticila)
+- [Amazon Author Adrian-Mircea Peticila](https://www.amazon.com/stores/Adrian-Mircea-Peticila/author/B0HTJXV3YT)
+- [ORCID 0009-0005-9601-9527](https://orcid.org/0009-0005-9601-9527)
+- [grai grai.page](https://grai.page/)
+- [Medium @adrian_m_peticila](https://medium.com/@adrian_m_peticila)
 - [Product Hunt @adrian_m_peticila](https://www.producthunt.com/@adrian_m_peticila)
 - [Gravatar adrianmpeticila](https://gravatar.com/adrianmpeticila)
 - [About.me adrian.peticila](https://about.me/adrian.peticila)
