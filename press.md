@@ -1,6 +1,6 @@
 # Press · Adrian M. Peticila, CMO & Brand Strategist
 
-Interviews and features on Adrian M. Peticila — CMO, brand strategist, founder of [Aah, Monster!](https://aah.monster) 20+ years in marketing. 29 brands built across 20+ markets.
+Interviews and features on Adrian M. Peticila - CMO, brand strategist, founder of [Aah, Monster!](https://aah.monster) 20+ years in marketing. 29 brands built across 20+ markets.
 
 - [Fractional Insider From Full-Time Exec to Fractional Leader: How Adrian Peticila Delivers Fast, Measurable Results How fractional leaders with operator experience deliver fast, measurable results. ↗](https://fractionalinsider.com/from-full-time-exec-to-fractional-leader-how-adrian-peticila-delivers-fast-measurable-results/)
 - [BizStack Adrian M. Peticila - CMO, Brand Strategist & Founder of Aah, Monster! "Branding is an H2H industry: Human 2 Human." ↗](https://bizstack.tech/adrian-m-peticila/)
@@ -19,7 +19,7 @@ media kit\
 
 Adrian M. Peticila is a CMO and brand strategist with 20+ years across B2B software, fintech, and financial services. Founder of Aah, Monster!, an executive personal branding consultancy. He works as a Fractional CMO and advises founders and C-suite executives on positioning and go-to-market strategy. Known for sharp, defensible positioning.
 
-### Standard Bio (120 words)
+### Standard Bio (119 words)
 
 Adrian M. Peticila is a CMO and brand strategist with 20+ years building, repositioning, and scaling B2B technology, fintech, and financial services brands across 20+ markets. He works as a Fractional CMO for companies that need senior marketing leadership without a full-time hire, and advises founders and C-suite executives on B2B brand positioning and go-to-market strategy. He is the founder of Aah, Monster!, an executive personal branding consultancy, and the creator of grai (grai.page), a voice and cadence tool for writers. He writes and speaks on GEO and AI visibility for marketing leaders. He is the author of two books, The Ultimate Personal Branding Manual and Getting Over Your Branding Fears. Based in Bucharest, Romania. Find him at peticila.ro.
 
