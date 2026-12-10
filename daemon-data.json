@@ -12,7 +12,7 @@
     "indieweb_profile": "https://indieweb.org/User:Peticila.ro",
     "github": "https://github.com/adrianpeticila",
     "endpoints": {
-      "daemon_ui": "https://peticila.ro/daemon/",
+      "daemon_ui": "https://aah.monster/daemon/",
       "daemon_json": "https://peticila.ro/daemon-data.json",
       "llms_txt": "https://peticila.ro/llms.txt",
       "llms_full_txt": "https://peticila.ro/llms-full.txt"

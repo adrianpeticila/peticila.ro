@@ -1,8 +1,24 @@
 # Cloudflare Pages / Workers static assets redirects
 # www → apex is handled automatically by Cloudflare custom domain settings
 
-/marketing-dach/ /b2b-growth/ 301
-/marketing-dach /b2b-growth/ 301
-/marketing-dach.md /b2b-growth.md 301
+/marketing-dach/ https://aah.monster/services/ 301
+/marketing-dach https://aah.monster/services/ 301
+/marketing-dach.md https://aah.monster/services/ 301
 /public/llms.txt /llms.txt 301
 /public/llms-full.txt /llms-full.txt 301
+
+# F5 consolidation to aah.monster
+/brand-strategy/ https://aah.monster/b2b-brand-positioning/ 301
+/brand-strategy https://aah.monster/b2b-brand-positioning/ 301
+/brand-strategy.md https://aah.monster/b2b-brand-positioning/ 301
+/b2b-marketing-consultant/ https://aah.monster/marketing-strategy-consultant/ 301
+/b2b-marketing-consultant https://aah.monster/marketing-strategy-consultant/ 301
+/b2b-marketing-consultant.md https://aah.monster/marketing-strategy-consultant/ 301
+/daemon/ https://aah.monster/daemon/ 301
+/daemon https://aah.monster/daemon/ 301
+/daemon.md https://aah.monster/daemon/ 301
+/mcp/ https://aah.monster/mcp/ 301
+/mcp https://aah.monster/mcp/ 301
+/b2b-growth/ https://aah.monster/services/ 301
+/b2b-growth https://aah.monster/services/ 301
+/b2b-growth.md https://aah.monster/services/ 301
