@@ -198,6 +198,7 @@ P. 006 — Press
 - [The CMO CMO Building An AI-Native Marketing Organization Says Marketing Leaders Are Focused On The Wrong AI Risks ↗](https://thecmo.com/career/adrian-peticila-2/)
 - [Authority Magazine Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster! on How AI Leaders Are Keeping AI Safe ↗](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic)
 - [Citation Labs Adrian Peticila on Why AI Visibility Belongs to Leadership ↗](https://citationlabs.com/adrian-peticila-ai-visibility/)
+- [IdeaMensch Adrian M. Peticila - Founder of Aah, Monster! ↗](https://ideamensch.com/adrian-peticila/)
 
 ## FAQ
 

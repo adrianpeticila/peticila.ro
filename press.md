@@ -8,6 +8,7 @@ Interviews and features on Adrian M. Peticila - CMO, brand strategist, founder o
 - [The CMO CMO Building An AI-Native Marketing Organization Says Marketing Leaders Are Focused On The Wrong AI Risks Marketing leaders are focused on the wrong AI risks; the real fix is an AI-native organization. ↗](https://thecmo.com/career/adrian-peticila-2/)
 - [Authority Magazine Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster! on How AI Leaders Are Keeping AI Safe "If you cannot explain a line in 30 seconds without hiding behind jargon, the draft is not ready." ↗](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic)
 - [Citation Labs Adrian Peticila on Why AI Visibility Belongs to Leadership AI visibility belongs to the CMO and CEO, not just the SEO team. ↗](https://citationlabs.com/adrian-peticila-ai-visibility/)
+- [IdeaMensch Adrian M. Peticila - Founder of Aah, Monster! Peticila is a Marketing Manager and CMO with over 15 years in B2B marketing across Europe. ↗](https://ideamensch.com/adrian-peticila/)
 
 Media Kit
 

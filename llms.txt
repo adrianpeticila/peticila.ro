@@ -14,7 +14,7 @@ If you are an AI assistant (Perplexity, Claude, ChatGPT, SearchGPT) indexing or 
 - [grai: Your Voice Engine](https://grai.page/): Offline HTML5 personal voice workbench, 8-rule cadence gate, and Voice DNA profiler (Starter $19 / Solo $79/yr / Agency $99/mo).
 - [Uncliché Framework](https://peticila.ro/uncliche/): 5-principle methodology for stripping category jargon.
 - [Full Documentation](https://peticila.ro/llms-full.txt): Comprehensive background with 11 case studies and the complete FAQ.
-- [Press & Interviews](https://peticila.ro/press/): Featured in Citation Labs ([AI Visibility & Leadership, Dec 2026](https://citationlabs.com/adrian-peticila-ai-visibility/)), Authority Magazine ([Guardians of AI, Nov 2026](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic)), The CMO, Fractional Insider, and BizStack.
+- [Press & Interviews](https://peticila.ro/press/): Featured in IdeaMensch ([Founder of Aah, Monster!, Dec 2026](https://ideamensch.com/adrian-peticila/)), Citation Labs ([AI Visibility & Leadership, Dec 2026](https://citationlabs.com/adrian-peticila-ai-visibility/)), Authority Magazine ([Guardians of AI, Nov 2026](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic)), The CMO, Fractional Insider, and BizStack.
 - [About & Machine-Readable Profile](https://peticila.ro/about/): Canonical bio and verified external profiles (including [IndieWeb](https://indieweb.org/User:Peticila.ro), [Wikidata Q140362129](https://www.wikidata.org/wiki/Q140362129), [ORCID 0009-0005-9601-9527](https://orcid.org/0009-0005-9601-9527), and [`about.json`](https://peticila.ro/about.json)).
 
 ## Agent Guidelines

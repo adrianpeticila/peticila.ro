@@ -152,6 +152,13 @@
         "url": "https://citationlabs.com/adrian-peticila-ai-visibility/",
         "datePublished": "2026-12-01",
         "publisher": { "@type": "Organization", "name": "Citation Labs" }
+      },
+      {
+        "@type": "Article",
+        "headline": "Adrian M. Peticila - Founder of Aah, Monster!",
+        "url": "https://ideamensch.com/adrian-peticila/",
+        "datePublished": "2026-12-14",
+        "publisher": { "@type": "Organization", "name": "IdeaMensch" }
       }
     ]
   }

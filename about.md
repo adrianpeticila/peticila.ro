@@ -84,6 +84,8 @@ Authority Magazine [Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster
 
 Citation Labs [Adrian Peticila on Why AI Visibility Belongs to Leadership](https://citationlabs.com/adrian-peticila-ai-visibility/)
 
+IdeaMensch [Adrian M. Peticila - Founder of Aah, Monster!](https://ideamensch.com/adrian-peticila/)
+
 Books
 
 ## books
