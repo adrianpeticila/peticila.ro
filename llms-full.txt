@@ -393,6 +393,7 @@ The same person across the web. If a profile isn't linked here, it isn't me.
 - [X / Twitter @adrianmpeticila](https://x.com/adrianmpeticila)
 - [GitHub adrianpeticila](https://github.com/adrianpeticila)
 - [GitHub Sponsors adrianpeticila](https://github.com/sponsors/adrianpeticila)
+- [Hugging Face AdrianMPeticila](https://huggingface.co/AdrianMPeticila)
 - [Aah, Monster! aah.monster](https://aah.monster/)
 - [Crunchbase person/adrian-peticila](https://www.crunchbase.com/person/adrian-peticila)
 - [Muck Rack adrian-mircea-peticila](https://muckrack.com/adrian-mircea-peticila)
@@ -1144,6 +1145,7 @@ Raw identity API and live directives. No corporate fluff, no sanitized bio. Buil
 
 - LinkedIn: https://www.linkedin.com/in/adrian-peticila/
 - GitHub: https://github.com/adrianpeticila
+- Hugging Face: https://huggingface.co/AdrianMPeticila
 - Wikidata: https://www.wikidata.org/wiki/Q140362129
 - ORCID: https://orcid.org/0009-0005-9601-9527
 - X / Twitter: https://x.com/adrianmpeticila

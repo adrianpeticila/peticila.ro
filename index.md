@@ -166,6 +166,7 @@ P. 004 — Find me
 - [aah.monster](https://aah.monster)
 - [Product Hunt](https://www.producthunt.com/@adrian_m_peticila)
 - [Crunchbase](https://www.crunchbase.com/person/adrian-peticila)
+- [Hugging Face](https://huggingface.co/AdrianMPeticila)
 - [adrian@peticila.ro](mailto:adrian@peticila.ro)
 
 ## Right now

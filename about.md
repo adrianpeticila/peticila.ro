@@ -104,6 +104,7 @@ The same person across the web. If a profile isn't linked here, it isn't me.
 - [X / Twitter @adrianmpeticila](https://x.com/adrianmpeticila)
 - [GitHub adrianpeticila](https://github.com/adrianpeticila)
 - [GitHub Sponsors adrianpeticila](https://github.com/sponsors/adrianpeticila)
+- [Hugging Face AdrianMPeticila](https://huggingface.co/AdrianMPeticila)
 - [Aah, Monster! aah.monster](https://aah.monster/)
 - [Crunchbase person/adrian-peticila](https://www.crunchbase.com/person/adrian-peticila)
 - [Muck Rack adrian-mircea-peticila](https://muckrack.com/adrian-mircea-peticila)
