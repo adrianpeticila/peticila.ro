@@ -126,6 +126,8 @@ The same person across the web. If a profile isn't linked here, it isn't me.
 - [Threads @adrian.peticila](https://www.threads.com/@adrian.peticila)
 - [Facebook adrian.peticila](https://www.facebook.com/adrian.peticila/)
 - [Buy Me a Coffee adrianmpeticila](https://buymeacoffee.com/adrianmpeticila)
+- [Favikon creator profile](https://creator.favikon.com/profile/648c53273d7bf34a332d24cf/)
+- [Krown adrian-m-peticila](https://krown.me/adrian-m-peticila)
 
 Contact
 
