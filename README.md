@@ -55,3 +55,10 @@ Live: [peticila.ro](https://peticila.ro)
 ## Copyright
 
 Copyright (c) 2026 Adrian M. Peticila. All rights reserved.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/footer-dunes-dark.webp">
+    <img src="img/footer-dunes-light.webp" alt="peticila.ro editorial dunes engraving" width="100%">
+  </picture>
+</p>
