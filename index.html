@@ -426,7 +426,7 @@
     @font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/BricolageGrotesque-600-normal.woff2') format('woff2'); }
     @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/fraunces-latin.woff2') format('woff2'); }
     @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/jetbrains-mono-latin.woff2') format('woff2'); }
-    html { font-size: 16px; scroll-behavior: smooth; overflow-x: clip; }
+    html { font-size: 16px; scroll-behavior: smooth; }
     .skip-link { position: absolute; top: -100%; left: 1rem; background: var(--red); color: #fff; padding: 0.5rem 1rem; font-size: 0.875rem; font-family: monospace; border-radius: 0 0 4px 4px; z-index: 9999; text-decoration: none; }
     .skip-link:focus { top: 0; }
     body {
@@ -436,7 +436,6 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       transition: background .3s, color .3s;
-      overflow-x: clip;
     }
     a { color: inherit; text-decoration: none; }
     .manifest-body a, .section p a { text-decoration: underline; text-underline-offset: 3px; }
@@ -919,48 +918,7 @@
     .press-arr { color: var(--mid); font-size: .8rem; justify-self: end; }
 
     /* ── FOOTER ───────────────────────────────────── */
-    footer { padding: 2.5rem 0 0; border-top: 1px solid var(--rule); background: var(--bg); isolation: isolate; }
-    .footer-vignette {
-      position: relative;
-      width: 100vw;
-      margin: 2rem calc(50% - 50vw) 0;
-      background: var(--bg);
-      line-height: 0;
-      overflow: hidden;
-      pointer-events: none;
-      user-select: none;
-      mask-image: linear-gradient(to bottom, transparent 0%, black 22%);
-      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 22%);
-    }
-    .footer-vignette img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 360px;
-      object-fit: cover;
-      object-position: center bottom;
-      filter: invert(1);
-      mix-blend-mode: screen;
-      opacity: 0.85;
-    }
-    [data-theme="light"] .footer-vignette img {
-      filter: none;
-      mix-blend-mode: multiply;
-      opacity: 0.90;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) .footer-vignette img {
-        filter: invert(1);
-        mix-blend-mode: screen;
-        opacity: 0.85;
-      }
-    }
-    @media (max-width: 768px) {
-      .footer-vignette img {
-        height: 220px;
-        max-height: 220px;
-      }
-    }
+    footer { padding: 2.5rem 0; border-top: 1px solid var(--rule); }
     .footer-inner {
       display: flex;
       flex-wrap: wrap;
@@ -1683,9 +1641,6 @@
             </a>
           </div>
         </div>
-      </div>
-      <div class="footer-vignette" aria-hidden="true">
-        <img src="/img/footer-vignette.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
       </div>
     </footer>
   </div>
