@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 — Adrian M. Peticila</title>
+  <title>404: Adrian M. Peticila</title>
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://peticila.ro/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -18,24 +18,32 @@
       --mid: #888880;
       --red: #D42020;
       --faint: #3A3A38;
+      --name: 'Unbounded', sans-serif;
+      --body: 'Bricolage Grotesque', sans-serif;
+      --mono: 'DM Mono', monospace;
     }
-    html, body { height: 100%; }
+    html, body { min-height: 100%; }
     body {
       background: var(--bg);
       color: var(--fg);
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: var(--body);
       display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    .err-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      min-height: 100vh;
-      padding: 2rem;
-    }
-    .wrap {
       text-align: center;
       max-width: 480px;
+      margin: 0 auto;
+      padding: 5rem 2rem;
     }
     .code {
-      font-family: 'Unbounded', sans-serif;
+      font-family: var(--name);
       font-size: clamp(5rem, 20vw, 9rem);
       font-weight: 900;
       color: var(--red);
@@ -43,14 +51,14 @@
       letter-spacing: -0.03em;
     }
     h1 {
-      font-family: 'Unbounded', sans-serif;
+      font-family: var(--name);
       font-size: clamp(1rem, 3vw, 1.4rem);
       font-weight: 900;
       color: var(--fg);
       margin-top: 1rem;
       text-transform: lowercase;
     }
-    p {
+    .err-wrap p {
       color: var(--mid);
       font-size: 0.95rem;
       margin-top: 0.75rem;
@@ -62,7 +70,7 @@
       padding: 0.75rem 2rem;
       background: var(--red);
       color: var(--fg);
-      font-family: 'Unbounded', sans-serif;
+      font-family: var(--name);
       font-size: 0.75rem;
       font-weight: 900;
       text-decoration: none;
@@ -70,14 +78,211 @@
       letter-spacing: 0.02em;
     }
     a.btn:hover { background: #b81c1c; }
+
+    /* UNIFIED MASSIF EDITORIAL FOOTER */
+    footer {
+      position: relative;
+      width: 100%;
+      background: #1A1B19;
+      color: var(--fg);
+      padding: 4.5rem 0 clamp(320px, 28vw, 480px);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      overflow: hidden;
+      isolation: isolate;
+      text-align: left;
+    }
+    footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background-image: repeating-linear-gradient(to bottom, rgba(255,255,255,0.065) 0 1px, transparent 1px 5px);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 60%, transparent 82%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 60%, transparent 82%);
+    }
+    .footer-bg-art {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      user-select: none;
+      overflow: hidden;
+    }
+    .footer-bg-art::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(18,18,16,0.62) 0%, rgba(18,18,16,0.44) 44%, rgba(18,18,16,0) 64%);
+    }
+    .footer-bg-art img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      display: block;
+    }
+    .footer-bg-art .art-light { display: none; }
+    .footer-bg-art .art-dark { display: block; }
+    footer > .wrap {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 3rem;
+      padding-bottom: 2.75rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .f-brand { flex: 0 1 34%; max-width: 310px; }
+    .f-wordmark {
+      font-family: var(--name);
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--fg);
+      margin-bottom: 0.75rem;
+      text-transform: lowercase;
+    }
+    .f-brand p {
+      font-size: 0.85rem;
+      color: var(--mid);
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+    .f-social {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.1rem;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--mid);
+    }
+    .f-social a { color: var(--fg); text-decoration: none; }
+    .f-social a:hover { color: var(--red); }
+    .f-cols {
+      flex: 0 1 58%;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2rem;
+    }
+    .f-col h3 {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--mid);
+      margin-bottom: 0.85rem;
+    }
+    .f-col ul { list-style: none; }
+    .f-col ul li { margin-bottom: 0.45rem; }
+    .f-col ul a {
+      font-size: 0.82rem;
+      color: var(--fg);
+      opacity: 0.84;
+      text-decoration: none;
+    }
+    .f-col ul a:hover { opacity: 1; color: var(--red); }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-top: 1.5rem;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--mid);
+    }
+    .f-colophon-right { display: inline-flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    @media (max-width: 768px) {
+      footer { padding: 3rem 0 240px; }
+      .footer-top { flex-direction: column; gap: 2rem; }
+      .f-brand { max-width: none; }
+      .f-cols { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <main class="err-wrap">
     <div class="code">404</div>
     <h1>page not found.</h1>
     <p>this url doesn't exist. the rest of the site does.</p>
     <a href="/" class="btn">back to home</a>
-  </div>
+  </main>
+
+  <footer>
+    <div class="footer-bg-art" aria-hidden="true">
+      <img class="art-light" src="/img/footer-massif-light.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
+      <img class="art-dark" src="/img/footer-massif-dark.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
+    </div>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="f-brand">
+          <div class="f-wordmark">adrian m. peticila</div>
+          <p>Marketing strategy and brand positioning. Written deliverables, zero noise.</p>
+          <div class="f-social">
+            <a href="https://www.linkedin.com/in/adrian-peticila/" rel="me noopener" target="_blank">LinkedIn</a>
+            <a href="https://github.com/adrianpeticila" rel="me noopener" target="_blank">GitHub</a>
+            <a href="https://github.com/sponsors/adrianpeticila" rel="me noopener" target="_blank">Sponsor</a>
+            <span>adrian@peticila.ro</span>
+          </div>
+        </div>
+        <div class="f-cols">
+          <div class="f-col">
+            <h3>Pages</h3>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/manifesto/">Manifesto</a></li>
+              <li><a href="/work/">Work</a></li>
+              <li><a href="/press/">Press</a></li>
+              <li><a href="/faq/">FAQ</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+            </ul>
+          </div>
+          <div class="f-col">
+            <h3>Strategy</h3>
+            <ul>
+              <li><a href="/uncliche/">Uncliché Your Brand</a></li>
+              <li><a href="/fractional-cmo/">Fractional CMO</a></li>
+              <li><a href="https://aah.monster/marketing-strategy-consultant/">B2B Marketing Consultant</a></li>
+              <li><a href="https://aah.monster/b2b-brand-positioning/">Brand Strategy</a></li>
+              <li><a href="https://aah.monster/services/">B2B Growth</a></li>
+            </ul>
+          </div>
+          <div class="f-col">
+            <h3>Ecosystem</h3>
+            <ul>
+              <li><a href="https://aah.monster">aah.monster</a></li>
+              <li><a href="/nemesis-li/faq/">Nemesis FAQ</a></li>
+              <li><a href="https://aah.monster/daemon/">Daemon</a></li>
+              <li><a href="https://aah.monster/mcp/">MCP Protocol</a></li>
+              <li><a href="https://hydra.peticila.ro/" target="_blank" rel="noopener">Hydra ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-inner">
+        <span>Published by <a rel="author" href="/about/" style="color:inherit;text-decoration:underline;">Adrian M. Peticila</a> &copy; 2026</span>
+        <div class="f-colophon-right">
+          <span><time datetime="2026-12-24">Updated December 2026</time></span>
+          <div class="colophon-gorgona" style="display:inline-flex;align-items:center;gap:6px;font-family:monospace;font-size:11px;opacity:0.85;">
+            <span>Engine:</span>
+            <a href="https://github.com/adrianpeticila/gorgona" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:inherit;border:1px solid currentColor;padding:2px 6px;border-radius:3px;">
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>Gorgona</span>
+              <span>★</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
