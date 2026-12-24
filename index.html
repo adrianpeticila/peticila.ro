@@ -426,7 +426,7 @@
     @font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/BricolageGrotesque-600-normal.woff2') format('woff2'); }
     @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/fraunces-latin.woff2') format('woff2'); }
     @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/jetbrains-mono-latin.woff2') format('woff2'); }
-    html { font-size: 16px; scroll-behavior: smooth; }
+    html { font-size: 16px; scroll-behavior: smooth; overflow-x: clip; }
     .skip-link { position: absolute; top: -100%; left: 1rem; background: var(--red); color: #fff; padding: 0.5rem 1rem; font-size: 0.875rem; font-family: monospace; border-radius: 0 0 4px 4px; z-index: 9999; text-decoration: none; }
     .skip-link:focus { top: 0; }
     body {
@@ -436,6 +436,7 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       transition: background .3s, color .3s;
+      overflow-x: clip;
     }
     a { color: inherit; text-decoration: none; }
     .manifest-body a, .section p a { text-decoration: underline; text-underline-offset: 3px; }
@@ -918,7 +919,55 @@
     .press-arr { color: var(--mid); font-size: .8rem; justify-self: end; }
 
     /* ── FOOTER ───────────────────────────────────── */
-    footer { padding: 2.5rem 0; border-top: 1px solid var(--rule); }
+    footer {
+      position: relative;
+      width: 100vw;
+      margin-left: calc(50% - 50vw);
+      padding: 2.5rem 0 clamp(290px, 26vw, 470px);
+      background: #1A1B19;
+      border-top: 1px solid var(--rule);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    [data-theme="light"] footer { background: #F5F4EF; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) footer { background: #1A1B19; }
+    }
+    .footer-bg-art {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: clamp(360px, 42vw, 620px);
+      z-index: 0;
+      pointer-events: none;
+      user-select: none;
+      overflow: hidden;
+      mask-image: linear-gradient(to bottom, transparent 0%, black 28%);
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 28%);
+    }
+    .footer-bg-art img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      display: block;
+    }
+    .footer-bg-art .art-light { display: none; }
+    .footer-bg-art .art-dark { display: block; }
+    [data-theme="light"] .footer-bg-art .art-light { display: block; }
+    [data-theme="light"] .footer-bg-art .art-dark { display: none; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .footer-bg-art .art-light { display: none; }
+      :root:not([data-theme="light"]) .footer-bg-art .art-dark { display: block; }
+    }
+    footer > .wrap { position: relative; z-index: 2; }
+    @media (max-width: 768px) {
+      footer { padding: 2.5rem 0 240px; }
+      .footer-bg-art { height: 320px; }
+    }
     .footer-inner {
       display: flex;
       flex-wrap: wrap;
@@ -1599,6 +1648,10 @@
 
   </main>
     <footer>
+      <div class="footer-bg-art" aria-hidden="true">
+        <img class="art-light" src="/img/footer-dunes-light.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
+        <img class="art-dark" src="/img/footer-dunes-dark.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
+      </div>
       <div class="wrap">
         <div class="footer-pages">
           <span>Pages</span>
