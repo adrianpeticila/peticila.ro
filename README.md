@@ -58,7 +58,7 @@ Copyright (c) 2026 Adrian M. Peticila. All rights reserved.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/footer-dunes-dark.webp">
-    <img src="img/footer-dunes-light.webp" alt="peticila.ro editorial dunes engraving" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="img/footer-massif-dark.webp">
+    <img src="img/footer-massif-light.webp" alt="peticila.ro fractured basalt massif engraving" width="100%">
   </picture>
 </p>

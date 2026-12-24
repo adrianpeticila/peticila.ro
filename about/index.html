@@ -511,7 +511,58 @@
       .wrap { padding: 0 1.5rem; }
       .hero { padding: 3rem 0 2rem; }
     }
-  </style>
+  
+
+/* ── INTEGRATED EDITORIAL FOOTER ── */
+html, body { overflow-x: clip; }
+footer.ed-footer { position: relative; width: 100vw; margin-left: calc(50% - 50vw); padding: 4rem 0 clamp(410px, 34vw, 560px); background: #1A1B19; color: var(--fg, #F0EBE0); border-top: 1px solid var(--rule, #1A1A1A); overflow: hidden; isolation: isolate; text-align: left; }
+[data-theme="light"] footer.ed-footer { background: #F5F4EF; color: var(--fg, #060606); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) footer.ed-footer { background: #1A1B19; } }
+footer.ed-footer * { box-sizing: border-box; }
+footer.ed-footer .footer-bg-art { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; user-select: none; overflow: hidden; }
+footer.ed-footer .footer-bg-art::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to bottom, rgba(18,18,16,0.62) 0%, rgba(18,18,16,0.44) 44%, rgba(18,18,16,0) 64%); }
+[data-theme="light"] footer.ed-footer .footer-bg-art::after { background: linear-gradient(to bottom, rgba(245,244,239,0.66) 0%, rgba(245,244,239,0.48) 44%, rgba(245,244,239,0) 64%); }
+footer.ed-footer .footer-bg-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; display: block; }
+footer.ed-footer .footer-bg-art .art-light { display: none; }
+footer.ed-footer .footer-bg-art .art-dark { display: block; }
+[data-theme="light"] footer.ed-footer .footer-bg-art .art-light { display: block; }
+[data-theme="light"] footer.ed-footer .footer-bg-art .art-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) footer.ed-footer .footer-bg-art .art-light { display: none; }
+  :root:not([data-theme="light"]) footer.ed-footer .footer-bg-art .art-dark { display: block; }
+}
+footer.ed-footer .ed-wrap { position: relative; z-index: 2; max-width: 920px; margin: 0 auto; padding: 0 2.5rem; }
+footer.ed-footer .ed-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 3rem; padding-bottom: 2.25rem; border-bottom: 1px solid var(--rule, #2a2a28); }
+footer.ed-footer .ed-brand { flex: 0 1 34%; max-width: 310px; }
+footer.ed-footer .ed-wordmark { font-family: var(--name, 'Unbounded', sans-serif); font-size: 1rem; font-weight: 900; letter-spacing: -0.02em; text-transform: lowercase; color: inherit; margin-bottom: 0.65rem; line-height: 1.1; }
+footer.ed-footer .ed-brand p { font-family: var(--body, 'Bricolage Grotesque', sans-serif); font-size: 0.78rem; color: var(--mid, #909088); line-height: 1.55; margin: 0 0 1rem; }
+footer.ed-footer .ed-social { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; font-family: var(--mono, 'DM Mono', monospace); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mid, #909088); }
+footer.ed-footer .ed-social a { color: inherit; opacity: 0.9; text-decoration: none; transition: color .15s; }
+footer.ed-footer .ed-social a:hover { color: var(--red, #D42020); }
+footer.ed-footer .ed-cols { flex: 0 1 58%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+footer.ed-footer .ed-col h3 { font-family: var(--mono, 'DM Mono', monospace); font-size: 0.58rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mid, #909088); margin: 0 0 0.75rem; }
+footer.ed-footer .ed-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+footer.ed-footer .ed-col a { font-family: var(--mono, 'DM Mono', monospace); font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase; color: inherit; opacity: 0.84; text-decoration: none; transition: color .15s, opacity .15s; }
+footer.ed-footer .ed-col a:hover { color: var(--red, #D42020); opacity: 1; }
+footer.ed-footer .ed-bottom { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; justify-content: space-between; align-items: center; padding-top: 1.25rem; font-family: var(--mono, 'DM Mono', monospace); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mid, #909088); }
+footer.ed-footer .ed-bottom a { color: inherit; text-decoration: none; transition: color .15s; }
+footer.ed-footer .ed-bottom a:hover { color: var(--red, #D42020); }
+footer.ed-footer .ed-colophon-right { display: inline-flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+body.in-footer .hydra-stamp, body.in-footer .grai-edge-tab { opacity: 0 !important; pointer-events: none !important; }
+@media (max-width: 768px) {
+  footer.ed-footer { padding: 3rem 0 270px; }
+  footer.ed-footer::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background-image: repeating-linear-gradient(to bottom, rgba(255,255,255,0.065) 0 1px, transparent 1px 5px); mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 60%, transparent 82%); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 60%, transparent 82%); }
+  [data-theme="light"] footer.ed-footer::before { background-image: repeating-linear-gradient(to bottom, rgba(6,6,6,0.065) 0 1px, transparent 1px 5px); }
+  footer.ed-footer .ed-wrap { padding: 0 1.25rem; }
+  footer.ed-footer .ed-top { flex-direction: column; gap: 2rem; }
+  footer.ed-footer .ed-brand { max-width: none; }
+  footer.ed-footer .ed-cols { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1.25rem; }
+  footer.ed-footer .ed-bottom { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+  footer.ed-footer .footer-bg-art { top: auto; height: 340px; mask-image: linear-gradient(to bottom, transparent 0%, black 26%); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 26%); }
+  footer.ed-footer .footer-bg-art::after { display: none; }
+}
+
+</style>
 <script src="/clarity.js" defer></script></head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -690,26 +741,74 @@
   </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="footer-pages" style="display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;font-family:var(--mono);font-size:.6rem;color:var(--mid);letter-spacing:.06em;margin-bottom:1rem;">
-      <a href="/manifesto/" style="color:var(--mid);transition:color .15s;">Manifesto</a>
-      <a href="/work/" style="color:var(--mid);transition:color .15s;">Work</a>
-      <a href="/uncliche/" style="color:var(--mid);transition:color .15s;">Uncliché Your Brand</a>
-      <a href="/press/" style="color:var(--mid);transition:color .15s;">Press</a>
-      <a href="/fractional-cmo/" style="color:var(--mid);transition:color .15s;">Fractional CMO</a>
-      <a href="https://aah.monster/services/" style="color:var(--mid);transition:color .15s;">B2B Growth</a>
-      <a href="https://aah.monster/marketing-strategy-consultant/" style="color:var(--mid);transition:color .15s;">B2B Marketing Consultant</a>
-      <a href="https://aah.monster/b2b-brand-positioning/" style="color:var(--mid);transition:color .15s;">Brand Strategy</a>
-      <a href="/privacy/" style="color:var(--mid);transition:color .15s;">Privacy</a>
-    </div>
-    <div class="footer-inner">
-      <span>Published by <a rel="author" href="https://peticila.ro/">Adrian M. Peticila</a> © 2026</span>
-      <span><time datetime="2026-08-19">Updated August 2026</time></span>
-      <span><a href="https://www.linkedin.com/in/adrian-peticila/" rel="me noopener" target="_blank" style="color:var(--mid);">LinkedIn</a> &nbsp;&middot;&nbsp; Contact: adrian@peticila.ro</span>
-    </div>
-  </div>
-</footer>
+<footer class="ed-footer">
+      <div class="footer-bg-art" aria-hidden="true">
+        <img class="art-light" src="/img/footer-massif-light.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
+        <img class="art-dark" src="/img/footer-massif-dark.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
+      </div>
+      <div class="ed-wrap">
+        <div class="ed-top">
+          <div class="ed-brand">
+            <div class="ed-wordmark">adrian m. peticila</div>
+            <p>Marketing strategy and brand positioning. Written deliverables, zero noise.</p>
+            <div class="ed-social">
+              <a href="https://www.linkedin.com/in/adrian-peticila/" rel="me noopener" target="_blank">LinkedIn</a>
+              <a href="https://github.com/adrianpeticila" rel="me noopener" target="_blank">GitHub</a>
+              <a href="https://github.com/sponsors/adrianpeticila" rel="me noopener" target="_blank">Sponsor</a>
+              <span>adrian@peticila.ro</span>
+            </div>
+          </div>
+          <div class="ed-cols">
+            <div class="ed-col">
+              <h3>Pages</h3>
+              <ul>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/manifesto/">Manifesto</a></li>
+                <li><a href="/work/">Work</a></li>
+                <li><a href="/press/">Press</a></li>
+                <li><a href="/faq/">FAQ</a></li>
+                <li><a href="/privacy/">Privacy</a></li>
+              </ul>
+            </div>
+            <div class="ed-col">
+              <h3>Strategy</h3>
+              <ul>
+                <li><a href="/uncliche/">Uncliché Your Brand</a></li>
+                <li><a href="/fractional-cmo/">Fractional CMO</a></li>
+                <li><a href="https://aah.monster/marketing-strategy-consultant/">B2B Marketing Consultant</a></li>
+                <li><a href="https://aah.monster/b2b-brand-positioning/">Brand Strategy</a></li>
+                <li><a href="https://aah.monster/services/">B2B Growth</a></li>
+              </ul>
+            </div>
+            <div class="ed-col">
+              <h3>Ecosystem</h3>
+              <ul>
+                <li><a href="https://aah.monster">aah.monster</a></li>
+                <li><a href="/nemesis-li/faq/">Nemesis FAQ</a></li>
+                <li><a href="https://aah.monster/daemon/">Daemon</a></li>
+                <li><a href="https://aah.monster/mcp/">MCP Protocol</a></li>
+                <li><a href="https://hydra.peticila.ro/" target="_blank" rel="noopener">Hydra ↗</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="ed-bottom">
+          <span>Published by <a rel="author" href="/about/" style="color:inherit;text-decoration:underline;">Adrian M. Peticila</a> &copy; 2026</span>
+          <div class="ed-colophon-right">
+            <span><time datetime="2026-08-01">Updated August 2026</time></span>
+            <div class="colophon-gorgona" style="display:inline-flex;align-items:center;gap:6px;font-family:monospace;font-size:11px;opacity:0.85;">
+              <span>Engine:</span>
+              <a href="https://github.com/adrianpeticila/gorgona" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:inherit;border:1px solid currentColor;padding:2px 6px;border-radius:3px;">
+                <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                <span>Gorgona</span>
+                <span>★</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>(function(){var f=document.querySelector('footer.ed-footer');if(!f||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){document.body.classList.toggle('in-footer',e[0].isIntersecting);},{threshold:0.02}).observe(f);})();</script>
 
 <script>
   const btn = document.getElementById('themeBtn');
